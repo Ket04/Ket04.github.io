@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfólio — Ketly Monteiro</title>
+  <meta name="description" content="Portfólio profissional de Ketly Monteiro — desenvolvedora e estudante de Sistemas para Internet.">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#7dd3fc; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --max-width:1000px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,#020617 0%, #07112a 100%); color:#e6eef8; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale}
+    .container{max-width:var(--max-width);margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#012;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px;padding:22px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .hero-inner{display:flex;flex-direction:column;gap:12px}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:0;color:var(--muted);line-height:1.5}
+    .cta{margin-top:8px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#012;font-weight:700;text-decoration:none}
+
+    main{display:grid;grid-template-columns:1fr;gap:20px;margin-top:20px}
+    .card{padding:18px;border-radius:12px;background:var(--card);box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    h2{margin:0 0 8px 0}
+    .projects{display:grid;grid-template-columns:1fr;gap:12px}
+    .project{padding:12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.03)}
+    ul.skills{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+    ul.skills li{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,0.03);color:var(--muted);font-weight:600}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* two-column layout for larger screens */
+    @media(min-width:880px){
+      .hero{grid-template-columns:1fr 340px}
+      main{grid-template-columns:1fr 360px}
+      .projects{grid-template-columns:1fr}
+    }
+
+    /* contact form */
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.05);background:transparent;color:inherit;margin-top:8px}
+    form button{margin-top:10px;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#012;font-weight:700}
+    .meta{color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">KM</div>
+        <div>
+          <div style="font-weight:700">Ketly Monteiro</div>
+          <div class="meta">Desenvolvedora • Sistemas para Internet</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projetos">Projetos</a>
+        <a href="#competencias">Competências</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero card" aria-labelledby="intro-title">
+      <div class="hero-inner">
+        <div>
+          <h1 id="intro-title">Olá — eu sou Ketly Monteiro</h1>
+          <p class="lead">Desenvolvedora e estudante de Sistemas para Internet. Crio aplicações web, sistemas em Java e dashboards em Power BI. Gosto de soluções limpas, código organizado e interfaces responsivas.</p>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#contato">Vamos conversar</a>
+          <a style="margin-left:12px;color:var(--muted);text-decoration:none;font-weight:700" href="#projetos">Ver projetos →</a>
+        </div>
+      </div>
+
+      <aside class="card" style="border-radius:12px;align-self:start">
+        <h3>Resumo</h3>
+        <p class="meta">Tecnologias principais</p>
+        <ul class="skills" aria-label="lista de tecnologias">
+          <li>Java</li><li>Spring Boot</li><li>HTML/CSS/JS</li><li>PostgreSQL</li><li>Power BI</li>
+        </ul>
+
+        <div style="margin-top:12px">
+          <p class="meta">Contato</p>
+          <p style="margin:6px 0 0 0"><strong>ketlyne.monteiro@fatec.sp.gov.br</strong></p>
+        </div>
+      </aside>
+    </section>
+
+    <main>
+      <section class="card" id="projetos" aria-labelledby="proj-title">
+        <h2 id="proj-title">Projetos & Experiência</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>PPE Control — Sistema de Gestão de EPIs</h3>
+            <p class="meta">Descrição: Sistema para controlar entrega, histórico e estoque de EPIs. Inclui notificações e relatórios.</p>
+            <p style="margin:8px 0 0 0"><strong>Tecnologias:</strong> Java, Spring Boot, Thymeleaf, PostgreSQL, Flyway.</p>
+          </article>
+
+          <article class="project">
+            <h3>MyStore — Loja Virtual</h3>
+            <p class="meta">Aplicação web com cadastro de produtos, categorias, autenticação e administração.</p>
+            <p style="margin:8px 0 0 0"><strong>Tecnologias:</strong> Spring Boot, Spring Security, PostgreSQL, Flyway.</p>
+          </article>
+
+          <article class="project">
+            <h3>Gran Gelato — Site Responsivo</h3>
+            <p class="meta">Site institucional com menu de cardápio, SVGs e layout adaptável.</p>
+            <p style="margin:8px 0 0 0"><strong>Tecnologias:</strong> HTML, CSS, JavaScript.</p>
+          </article>
+
+          <article class="project">
+            <h3>Power BI — Dashboard de Vendas</h3>
+            <p class="meta">Dashboards com KPIs, análise temporal e segmentação por produto/cliente.</p>
+            <p style="margin:8px 0 0 0"><strong>Tecnologias:</strong> Power BI Desktop (.pbix).</p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="card" id="competencias" aria-labelledby="skills-title">
+        <h2 id="skills-title">Competências</h2>
+        <p class="meta">Habilidades técnicas e ferramentas</p>
+        <ul class="skills" style="margin-top:12px">
+          <li>Java</li><li>Spring Boot</li><li>Thymeleaf</li><li>HTML/CSS</li><li>JavaScript</li><li>PostgreSQL</li><li>MySQL</li><li>Power BI</li><li>Git</li>
+        </ul>
+
+        <h3 style="margin-top:14px">Formação</h3>
+        <p class="meta">Sistemas para Internet — Fatec Jales (em andamento)</p>
+
+        <h3 style="margin-top:12px">Outros</h3>
+        <p class="meta">Conhecimentos em ABNT para formatação acadêmica, práticas de OOP, Flyway, e segurança básica.</p>
+      </aside>
+    </main>
+
+    <section class="card" id="contato" style="margin-top:20px">
+      <h2>Contato</h2>
+      <p class="meta">Prefere que eu gere um arquivo pronto (PDF/Word) com esse conteúdo? Ou deseja editar algum trecho antes?</p>
+
+      <form action="mailto:ketlyne.monteiro@fatec.sp.gov.br" method="post" enctype="text/plain">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" placeholder="Seu nome">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+        <button type="submit">Enviar por e‑mail</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2025 Ketly Monteiro</p>
+    </footer>
+  </div>
+</body>
+</html>
